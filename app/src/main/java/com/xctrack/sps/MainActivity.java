@@ -110,7 +110,12 @@ public class MainActivity extends AppCompatActivity {
             startActivity(i);
         });
 
-        registerReceiver(receiver, new IntentFilter(RecorderService.ACTION_FLIGHT_SAVED));
+        IntentFilter filter = new IntentFilter(RecorderService.ACTION_FLIGHT_SAVED);
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            registerReceiver(receiver, filter, Context.RECEIVER_NOT_EXPORTED);
+        } else {
+            registerReceiver(receiver, filter);
+        }
     }
 
     @Override protected void onDestroy() {
