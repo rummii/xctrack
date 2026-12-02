@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="20dp">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView android:text="SPS Flight Recorder" android:textSize="22sp"
+            android:textStyle="bold" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginBottom="16dp"/>
+        <TextView android:id="@+id/status" android:text="Not logged in"
+            android:textSize="15sp" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="12dp"/>
+        <EditText android:id="@+id/memberField" android:hint="SPS Member ID"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="text"/>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <Button android:id="@+id/btnLogin" android:text="Login"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnQr" android:text="Scan QR"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnStart" android:text="Start Recording"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"/>
+        <Button android:id="@+id/btnStop" android:text="Stop Recording"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnUploadLast" android:text="Upload Last Flight to SPS"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"/>
+        <Button android:id="@+id/btnProgression" android:text="SPS Progression"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
