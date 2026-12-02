@@ -23,7 +23,7 @@
             </intent-filter>
         </activity>
         <activity android:name=".ProgressionActivity" android:exported="false"/>
-        <activity android:name=".QrScanActivity" android:exported="false"/>
+        <activity android:name=".QrScanActivity" android:exported="true"/>
         <service android:name=".RecorderService" android:exported="false" android:foregroundServiceType="location"/>
         <provider
             android:name="androidx.core.content.FileProvider"
